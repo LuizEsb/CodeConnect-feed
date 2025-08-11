@@ -4,7 +4,7 @@ Durante meus estudos sobre React, desenvolvi esta página que é continuação d
 
 ![imagem tela de login codeConnect](https://i.imgur.com/g7R7nlP.png)
 
-## Teste a página [aqui](https://code-connect-nine-rose.vercel.app/)
+## Teste a página [aqui](https://luizesb.github.io/CodeConnect-feed/)
 
 ## Confira o projeto principal [aqui](https://github.com/LuizEsb/CodeConnect)
 
