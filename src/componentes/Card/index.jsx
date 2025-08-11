@@ -2,7 +2,7 @@ import "./styles.css"
 import Capa from "./assets/Code editor.png";
 import Code from "./assets/code.svg";
 import Share from "./assets/share.svg";
-import Chat from "./assets/share.svg";
+import Chat from "./assets/chat.svg";
 import Icone from "./assets/usuario.png";
 
 export default function Card({ imagemUrl, titulo, resumo, linhasDeCodigo, compartilhamentos, comentarios, usuario }) {
