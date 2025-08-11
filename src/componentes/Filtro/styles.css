@@ -1,0 +1,46 @@
+.container-filtro ul li {
+    background-color: var(--cinza-claro);
+    color: var(--cinza-escuro);
+    font-size: 18px;
+    padding: 0.25em 0.5em;
+    border-radius: 4px;
+}
+
+.container-filtro {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1em; 
+}
+
+.container-filtro ul {
+    list-style-type: none;
+    display: flex;
+    gap: 10px;
+}
+
+.container-filtro button {
+    border: none;
+    background-color: transparent;
+    font-size: 18px;
+    color: var(--cinza-medio);
+}
+
+.container-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3.5em;
+    margin-bottom: 2em;
+    gap: 1.5em;
+}
+
+.titulo {
+    font-family: var(--fonte);
+    color: var(--cinza-medio);
+    font-size: 22px;
+}
+
+.active {
+    color: var(--verde-destaque);
+    text-decoration: underline;
+}
